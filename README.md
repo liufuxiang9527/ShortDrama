@@ -21,7 +21,7 @@
 ## 下载安装
 
 - 最新版本：[Releases](https://github.com/await-ll/ShortDrama/releases/latest)
-- 当前版本：`v1.0.12`（versionCode `10012`）
+- 当前版本：`v1.0.13`（versionCode `10013`）
 - 支持 Android TV / Android 6.0+（armeabi-v7a）
 - 在线更新清单：`https://raw.githubusercontent.com/await-ll/ShortDrama/main/version.json`
 - 直连下载镜像：https://await-nginx.iepose.cn/shortdrama/
@@ -39,7 +39,7 @@
 - 点赞/收藏缺省计数显示 0 并实时更新；系列剧推荐列表与未上线季预约
 - 播放页右上角定时时钟：每半小时整点前后 10 秒显示 HH:mm
 - 右侧评论抽屉：头像、楼层回复缩进、分页加载
-- 弹幕：进度驱动、表情图标、轨道防重叠；平滑播放时钟逐帧插值，滚动顺滑不卡顿；修复弹幕未到左边界偶发提前消失
+- 弹幕：进度驱动、表情图标、轨道防重叠；平滑播放时钟逐帧插值，滚动顺滑不卡顿；修复弹幕未到左边界偶发提前消失；单条弹幕始终贴屏幕最顶端
 - 弹幕点赞数：白色空心爱心 + 常规字重数字，0 时隐藏
 - 过滤蓝牙音频 AVRCP 误发暂停命令，播放中不再被蓝牙音箱意外暂停；蓝牙遥控器按键不受影响
 - 集间切换取消加载动画：下一集后台预加载，手动/自动切集静默无缝切换；HUD 选集显示 `当前集/总集数`（如 `1/230`）

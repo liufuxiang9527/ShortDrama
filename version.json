@@ -1,8 +1,8 @@
 {
-  "versionCode": 10012,
-  "versionName": "1.0.12",
-  "apkUrl": "https://github.com/await-ll/ShortDrama/releases/download/v1.0.12/app-release.apk",
-  "sha256": "2be42a31e117dcbe9ea66388e101e6f42b09b763408981f86e3337b023dbe568",
-  "changelog": "v1.0.12：修复蓝牙音频设备（AVRCP）误发暂停媒体键导致播放中偶发自动暂停；过滤仅针对 AVRCP 通道的暂停/播放暂停键，小米/极米等蓝牙遥控器及普通按键不受影响。",
+  "versionCode": 10013,
+  "versionName": "1.0.13",
+  "apkUrl": "https://github.com/await-ll/ShortDrama/releases/download/v1.0.13/app-release.apk",
+  "sha256": "0c14eae2806404234524972afe780eb8a6b9a1bdad0845b2d40b48212839272f",
+  "changelog": "v1.0.13：修复弹幕较少时单条弹幕未贴屏幕最顶端显示的问题（选轨恢复始终从第 1 行向下扫描空闲轨道；同轨多条仍按间距与防追尾规则正常复用，不会重叠）。",
   "profileVersion": "assets"
 }
