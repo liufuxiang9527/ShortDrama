@@ -21,7 +21,7 @@
 ## 下载安装
 
 - 最新版本：[Releases](https://github.com/await-ll/ShortDrama/releases/latest)
-- 当前版本：`v1.0.10`（versionCode `10010`）
+- 当前版本：`v1.0.11`（versionCode `10011`）
 - 支持 Android TV / Android 6.0+（armeabi-v7a）
 - 在线更新清单：`https://raw.githubusercontent.com/await-ll/ShortDrama/main/version.json`
 - 直连下载镜像：https://await-nginx.iepose.cn/shortdrama/
@@ -39,8 +39,11 @@
 - 点赞/收藏缺省计数显示 0 并实时更新；系列剧推荐列表与未上线季预约
 - 播放页右上角定时时钟：每半小时整点前后 10 秒显示 HH:mm
 - 右侧评论抽屉：头像、楼层回复缩进、分页加载
-- 弹幕：进度驱动、表情图标、轨道防重叠；平滑播放时钟逐帧插值，滚动顺滑不卡顿
+- 弹幕：进度驱动、表情图标、轨道防重叠；平滑播放时钟逐帧插值，滚动顺滑不卡顿；修复弹幕未到左边界偶发提前消失
 - 弹幕点赞数：白色空心爱心 + 常规字重数字，0 时隐藏
+- 集间切换取消加载动画：下一集后台预加载，手动/自动切集静默无缝切换；HUD 选集显示 `当前集/总集数`（如 `1/230`）
+- 统一自定义确认框与下载进度弹窗：深色圆角卡片、选中按钮描边+底色、未选中无底色
+- 系列剧切换清栈并释放旧播放器解码器，修复切剧起播卡加载与返回栈无限堆积；按 HOME 返回桌面再进入应用自动清理旧页面并重置首页
 - 打开应用自动检测更新，发现新版本弹出更新弹窗；更新检查与 APK 下载优先 NAS 镜像（https://await-nginx.iepose.cn/shortdrama/），失败自动回退 GitHub
 - 设置页设备信息展示真实本机品牌/型号/Android 版本，并标注固定接口签名设备档案
 - 选集 48dp 紧凑 chip 网格，已看/观看中/当前播放以淡色区分，未观看浅色描边
@@ -50,6 +53,7 @@
 - 抽屉点击登录直接全屏二维码扫码登录；历史分页加载与失败重试
 - 统一标题与二级筛选/管理/展开筛选同行大间距布局；网格首帧预判列数防闪动
 - 检查更新说明按序号展示，下载时显示进度条
+- 清理协程取消处理与 Android 6 登出兼容，统一页面路由并清理退役冗余代码与未用资源
 - 在线更新（GitHub Releases）
 - 应用图标与 Android TV 横幅（Banner）
 
@@ -113,9 +117,13 @@
 | --- | --- |
 | ![自动续播第二集](screenshots/27_auto_next_episode.png) | ![自动更新弹窗](screenshots/28_auto_update.png) |
 
-| 设置 · 设备信息（真实本机 + 固定签名档案） |
+| 设置 · 设备信息（真实本机 + 固定签名档案） | 统一确认提示框（自定义样式） |
+| --- | --- |
+| ![设备信息](screenshots/29_device_info.png) | ![确认提示框](screenshots/30_confirm_dialog.png) |
+
+| 播放 HUD 选集显示当前集/总集数 |
 | --- |
-| ![设备信息](screenshots/29_device_info.png) |
+| ![HUD 集数](screenshots/31_hud_episode_counter.png) |
 
 ## 开源协议
 
