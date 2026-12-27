@@ -1,8 +1,8 @@
 {
-  "versionCode": 10011,
-  "versionName": "1.0.11",
-  "apkUrl": "https://github.com/await-ll/ShortDrama/releases/download/v1.0.11/app-release.apk",
-  "sha256": "e33f5657d392bd3969746873d219eef4d39f63892e8dd1f17988601937ca017e",
-  "changelog": "v1.0.11：①修复弹幕未到左边界偶发提前消失；②按 HOME 返回桌面再进入应用自动清理已打开页面并重置首页；③修复播放页系列剧切换起播卡加载与返回栈无限堆积；④重写统一确认提示框与下载进度弹窗（自定义深色卡片，选中按钮描边+底色）；⑤播放页 HUD 选集显示 当前集/总集数（如 1/230）；⑥集间切换取消加载动画，下一集后台预加载静默切换；⑦清理协程取消处理与 Android 6 登出兼容，统一页面路由并清理退役冗余代码与未用资源。",
+  "versionCode": 10012,
+  "versionName": "1.0.12",
+  "apkUrl": "https://github.com/await-ll/ShortDrama/releases/download/v1.0.12/app-release.apk",
+  "sha256": "2be42a31e117dcbe9ea66388e101e6f42b09b763408981f86e3337b023dbe568",
+  "changelog": "v1.0.12：修复蓝牙音频设备（AVRCP）误发暂停媒体键导致播放中偶发自动暂停；过滤仅针对 AVRCP 通道的暂停/播放暂停键，小米/极米等蓝牙遥控器及普通按键不受影响。",
   "profileVersion": "assets"
 }
