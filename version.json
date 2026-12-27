@@ -1,8 +1,8 @@
 {
-  "versionCode": 10013,
-  "versionName": "1.0.13",
-  "apkUrl": "https://github.com/await-ll/ShortDrama/releases/download/v1.0.13/app-release.apk",
-  "sha256": "0c14eae2806404234524972afe780eb8a6b9a1bdad0845b2d40b48212839272f",
-  "changelog": "v1.0.13：修复弹幕较少时单条弹幕未贴屏幕最顶端显示的问题（选轨恢复始终从第 1 行向下扫描空闲轨道；同轨多条仍按间距与防追尾规则正常复用，不会重叠）。",
+  "versionCode": 10014,
+  "versionName": "1.0.14",
+  "apkUrl": "https://github.com/await-ll/ShortDrama/releases/download/v1.0.14/app-release.apk",
+  "sha256": "a534a85b53924f67a71cb0fad44b72f861e66f9606c436c391c016920141ba31",
+  "changelog": "v1.0.14：\n1、新增整剧播完推荐窗口：整季/整剧最后一集播完后弹出推荐剧集，优先推荐同 IP 系列剧其他季，其次推荐相同题材剧集，最多展示 4 部；窗口 10 秒倒计时，无操作自动播放第一部，上下键选择、OK 立即播放、返回键退出。\n2、修复播放历史与观看进度未同步到云端的问题：播放页与推荐页账号接口补上登录 Cookie，切集、本集播完、退后台和退出播放页都会双写进度与历史；已看多集后详情页不再被过期云端记录影响而提示从旧集开始播放。",
   "profileVersion": "assets"
 }
